@@ -5,7 +5,7 @@ It is written in C++, using Niels Lohmann's [library](https://github.com/nlohman
 
 <br>
 
-#### Things you need
+### Things you need
 - A C++ compiler
 - Archivist source code
 - Niels Lohmann's [JSON Library](https://github.com/nlohmann/json)
@@ -13,7 +13,7 @@ It is written in C++, using Niels Lohmann's [library](https://github.com/nlohman
 
 <br>
 
-#### Setup
+### Setup
 Note: I have not tried compiling on Linux or Mac. Tools and commands may be different.
 
 I used [MSYS2](https://www.msys2.org/), which includes G++ (a C++ compiler) and Pacman (a package manager).
@@ -27,7 +27,7 @@ Clone VATPlayback's [repository](https://github.com/DIYLabsED/vatplayback/). On 
 
 <br>
 
-#### Compiling
+### Compiling
 If you're using VSCode, you can open the `vatplayback` folder. Pressing `CTRL` + `SHIFT` + `B` should start the build process defined in `/.vscode/tasks.json`. 
 If you're using a terminal, `cd` into `/src/archivist`, and run `g++ -std=c++17 -I path-to-MSYS2\mingw64\include archivist.cpp -o archivist `. Replace `path-to-MSYS2` with the path of your MSYS2 installation.
 
