@@ -19,7 +19,7 @@ Note: I have not tried compiling on Linux or Mac. Tools and commands may be diff
 I used [MSYS2](https://www.msys2.org/), which includes G++ (a C++ compiler) and Pacman (a package manager).
 Download the installer and follow its instructions to install MSYS2.
 
-To install Lohmann's JSON library and cURL, run the following commands:
+To install Lohmann's JSON library and cURL, run the following commands in MSYS2's terminal:
 `pacman -S mingw-w64-x86_64-curl`
 `pacman -S mingw-w64-x86_64-nlohmann-json` (or `pacman -S mingw-w64-i686-nlohmann-json` if you're using an I686-architecture processor)
 
