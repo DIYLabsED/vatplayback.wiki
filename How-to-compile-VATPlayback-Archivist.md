@@ -28,11 +28,16 @@ Clone VATPlayback's [repository](https://github.com/DIYLabsED/vatplayback/). On 
 <br>
 
 ### Compiling
-If you're using VSCode, you can open the `vatplayback` folder. Pressing `CTRL` + `SHIFT` + `B` should start the build process defined in `/.vscode/tasks.json`. 
+If you're using VSCode, open the `vatplayback` folder. Pressing `CTRL` + `SHIFT` + `B` should start the build process defined in `/.vscode/tasks.json`. 
 
 If you're using a terminal, `cd` into `/src/archivist`, and run `g++ -std=c++17 -I path-to-MSYS2\mingw64\include archivist.cpp -o archivist `. Replace `path-to-MSYS2` with the path of your MSYS2 installation.
 
-Note: You may get an error saying `#include errors detected.`. In this case, check you are running MSYS2's G++ by running `g++ --version`. You should see something like:
+You should now see an executable named `archivist` in `/src/archivist`.
+
+<br>
+
+### Errors
+You may get an error saying `#include errors detected.`. In this case, check you are running MSYS2's G++ by running `g++ --version`. You should see something like:
 ```
 g++ (Rev2, Built by MSYS2 project) 14.2.0
 Copyright (C) 2024 Free Software Foundation, Inc.
@@ -42,4 +47,3 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 If you don't see `Built by MSYS2 project`, try running your command from MSYS2's terminal, or try adding `path-to-MSYS2\mingw64\bin` (replacing `path-to-MSYS2` with the path of your MSYS2 installation) to your system's environment variables.
 
-You should now see an executable named `archivist` in `/src/archivist`.
