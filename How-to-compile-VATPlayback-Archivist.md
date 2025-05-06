@@ -20,8 +20,8 @@ I used [MSYS2](https://www.msys2.org/), which includes G++ (a C++ compiler) and 
 Download the installer and follow its instructions to install MSYS2.
 
 To install Lohmann's JSON library and cURL, run the following commands in MSYS2's terminal:
-`pacman -S mingw-w64-x86_64-curl`
-`pacman -S mingw-w64-x86_64-nlohmann-json` (or `pacman -S mingw-w64-i686-nlohmann-json` if you're using an I686-architecture processor)
+- `pacman -S mingw-w64-x86_64-curl`
+- `pacman -S mingw-w64-x86_64-nlohmann-json` (or `pacman -S mingw-w64-i686-nlohmann-json` if you're using an I686-architecture processor)
 
 Clone VATPlayback's [repository](https://github.com/DIYLabsED/vatplayback/). On the `dev` branch, you should see `/src/archivist/archivist.cpp`.
 
