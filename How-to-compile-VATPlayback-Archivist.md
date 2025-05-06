@@ -29,6 +29,7 @@ Clone VATPlayback's [repository](https://github.com/DIYLabsED/vatplayback/). On 
 
 ### Compiling
 If you're using VSCode, you can open the `vatplayback` folder. Pressing `CTRL` + `SHIFT` + `B` should start the build process defined in `/.vscode/tasks.json`. 
+
 If you're using a terminal, `cd` into `/src/archivist`, and run `g++ -std=c++17 -I path-to-MSYS2\mingw64\include archivist.cpp -o archivist `. Replace `path-to-MSYS2` with the path of your MSYS2 installation.
 
 Note: You may get an error saying `#include errors detected.`. In this case, check you are running MSYS2's G++ by running `g++ --version`. You should see something like:
